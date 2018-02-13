@@ -2,6 +2,8 @@
 
 This is not so much a plan as a map-as-we-explore, to make sense of the literature and show how it all fits together.
 
+**Legend**
+
 ✔ = read, in great detail or as much as necessary
 
 🔴 = not yet read, higher priority
@@ -9,6 +11,10 @@ This is not so much a plan as a map-as-we-explore, to make sense of the literatu
 🔵 = not yet read, lower priority
 
 🌕 = not read, no need
+
+🐝 = current focus of work
+
+📒 = link to a notebook
 
 
 ## Core techniques
@@ -18,13 +24,13 @@ There are two interesting avenues to explore for learning on graphs with feature
 
 ### 1 Graph-Convolutional Network (GCN) in an Autoencoder setting
 
-First step: semi-supervised learning with a GCN. This can be:
+First step: semi-supervised learning with a GCN. We explore this in 📒 [gcn-supervised](https://github.com/ixxi-dante/nw2vec/blob/master/gcn-supervised.ipynb). Learning can be:
 
 * transductive, learning labels for unlabelled nodes in a graph where some nodes are already labelled (✔ [Kipf & Welling, 2016, “Semi-Supervised Classification with Graph Convolutional Networks”](http://arxiv.org/abs/1609.02907), relying on ✔ [Tchebychev approximation to Graph convolutions](http://arxiv.org/abs/1606.09375))
 * inductive, learning a parametrisation of the features in the previous technique, such that you can generalise to unseen nodes (🔴 [Hamilton, Ying, & Leskovec, 2017, “Inductive Representation Learning on Large Graphs”](http://arxiv.org/abs/1706.02216))
 * learning features on the edges can be incorporated using a bipartite graph (✔ [van den Berg, Kipf, & Welling, 2017, “Graph Convolutional Matrix Completion”](http://arxiv.org/abs/1706.02263), and 🔵 [Schlichtkrull et al., 2017, “Modeling Relational Data with Graph Convolutional Networks”](http://arxiv.org/abs/1703.06103))
 
-Second step: GCN in an autoencoder setting. This can be:
+🐝 Second step: GCN in an autoencoder setting. This can be:
 
 * the most basic, reconstructing the adjacency matrix (✔ [Kipf & Welling, 2016, “Variational Graph Auto-Encoders”](http://arxiv.org/abs/1611.07308), relying on ✔ [Variational Auto-Encoders](http://arxiv.org/abs/1312.6114), see 🔴 [tutorial](https://arxiv.org/abs/1606.05908))
 * our first project: reconstructing features of the nodes also (not only the edges through adjacency matrix) in order to make the representations useful
