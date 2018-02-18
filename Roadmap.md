@@ -57,7 +57,7 @@ Here are a number of well-known (even "best practice") improvements that can be 
 
 Several techniques are commonly used on top of general neural network principles to make learning more robust and generalisable:
 
-* 🔴 [Vincent et al., 2010, “Stacked Denoising Autoencoders: Learning Useful Representations in a Deep Network with a Local Denoising Criterion”](http://www.jmlr.org/papers/v11/vincent10a.html)
+* ✔ [Vincent et al., 2010, “Stacked Denoising Autoencoders: Learning Useful Representations in a Deep Network with a Local Denoising Criterion”](http://www.jmlr.org/papers/v11/vincent10a.html)
 * 🔴 [Nitish Srivastava et al., 2014, “Dropout: A Simple Way to Prevent Neural Networks from Overfitting”](http://jmlr.org/papers/v15/srivastava14a.html), which seems to generalise denoising techniques
 * 🔵 [Sparsity constraints](http://ufldl.stanford.edu/wiki/index.php/Autoencoders_and_Sparsity) in the optimised function
 
