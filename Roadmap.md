@@ -32,7 +32,7 @@ First step: semi-supervised learning with a GCN. We explore this in 📒 [gcn-su
 
 🐝 Second step: GCN in an autoencoder setting. This can be:
 
-* the most basic, reconstructing the adjacency matrix (✔ [Kipf & Welling, 2016, “Variational Graph Auto-Encoders”](http://arxiv.org/abs/1611.07308), relying on 🔴 [Variational Bayes](https://www.cse.buffalo.edu//faculty/mbeal/thesis/) and ✔ [Variational Auto-Encoders](http://arxiv.org/abs/1312.6114), see ✔ [tutorial](https://arxiv.org/abs/1606.05908))
+* the most basic, reconstructing the adjacency matrix (✔ [Kipf & Welling, 2016, “Variational Graph Auto-Encoders”](http://arxiv.org/abs/1611.07308), relying on 🔴 [Variational Bayes](https://www.cse.buffalo.edu//faculty/mbeal/thesis/) and Variational Auto-Encoders ✔ [1](http://arxiv.org/abs/1312.6114) ✔ [2](http://arxiv.org/abs/1401.4082), see ✔ [tutorial](https://arxiv.org/abs/1606.05908))
 * our first project: reconstructing features of the nodes also (not only the edges through adjacency matrix) in order to make the representations useful
 * possible second project: also reconstructing features on the edges
 
