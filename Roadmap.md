@@ -73,4 +73,4 @@ Exploring the literature shows several classical papers are repeatedly cited. Th
 Also a few papers that could give a good overview of some aspect of the field:
 
 * [🔵Bengio, Courville, & Vincent, 2012, “Representation Learning: A Review and New Perspectives”](http://arxiv.org/abs/1206.5538)
-* 🔵 [Hauser & Ray, 2017, “Principles of Riemannian Geometry in Neural Networks”](http://papers.nips.cc/paper/6873-principles-of-riemannian-geometry-in-neural-networks)
+* [🔵Hauser & Ray, 2017, “Principles of Riemannian Geometry in Neural Networks”](http://papers.nips.cc/paper/6873-principles-of-riemannian-geometry-in-neural-networks)
