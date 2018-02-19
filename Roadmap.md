@@ -17,18 +17,16 @@ This is not so much a plan as a map-as-we-explore, to make sense of the literatu
 📒 = link to a notebook
 
 
-## Core techniques
-
-There are two interesting avenues to explore for learning on graphs with features on nodes and edges.
-
-
-### 1 Graph-Convolutional Network (GCN) in an Autoencoder setting
+## Core technique: learning to transform features as well as aggregating one's neighbouring features
 
 First step: semi-supervised learning with a GCN. We explore this in [📒gcn-supervised](https://github.com/ixxi-dante/nw2vec/blob/master/gcn-supervised.ipynb). Learning can be:
 
 * transductive, learning labels for unlabelled nodes in a graph where some nodes are already labelled ([✔Kipf & Welling, 2016, “Semi-Supervised Classification with Graph Convolutional Networks”](http://arxiv.org/abs/1609.02907), relying on [✔Tchebychev approximation to Graph convolutions](http://arxiv.org/abs/1606.09375))
 * inductive, learning a parametrisation of the features in the previous technique, such that you can generalise to unseen nodes ([🔴Hamilton, Ying, & Leskovec, 2017, “Inductive Representation Learning on Large Graphs”](http://arxiv.org/abs/1706.02216))
 * learning features on the edges can be incorporated using a bipartite graph ([✔van den Berg, Kipf, & Welling, 2017, “Graph Convolutional Matrix Completion”](http://arxiv.org/abs/1706.02263), and [🔵Schlichtkrull et al., 2017, “Modeling Relational Data with Graph Convolutional Networks”](http://arxiv.org/abs/1703.06103))
+* using an attention mechanism generalises the type of convolution (beating standard GCN), and paves the way for using edge features ([✔Veličković et al., 2017, “Graph Attention Networks”](http://arxiv.org/abs/1710.10903))
+
+  Attention is a technique to flexibly focus on parts of the available data, be it to take some structure into account or whatnot. [✔Olah & Carter, 2016, “Attention and Augmented Recurrent Neural Networks”](https://doi.org/10.23915/distill.00001) showcases its uses (also giving some inspiration for how, in the GCN, we could make node interactions more complex given edge features).
 
 🐝 Second step: GCN in an autoencoder setting. This can be:
 
@@ -40,13 +38,6 @@ Interpreting the autoencoder can be done:
 
 * by creating the reconstruction-cost curve and looking at its shape (does it have steps? are there canonical dimension numbers in the graph features?)
 * by "intermediate layer understanding" techniques ([🔵Alain & Bengio, 2016, “Understanding Intermediate Layers Using Linear Classifier Probes”](http://arxiv.org/abs/1610.01644))
-
-
-### 2 Attention-based techniques
-
-Attention is a technique to flexibly focus on parts of the available data, be it to take some structure into account or whatnot. [✔Olah & Carter, 2016, “Attention and Augmented Recurrent Neural Networks”](https://doi.org/10.23915/distill.00001) showcases its uses (also giving some inspiration for how, in the GCN, we could make node interactions more complex given edge features).
-
-[🔴Veličković et al., 2017, “Graph Attention Networks”](http://arxiv.org/abs/1710.10903) use the technique and seem to beat GCN-based approaches.
 
 
 ## Orthogonal improvements
