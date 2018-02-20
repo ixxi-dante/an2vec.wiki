@@ -22,7 +22,7 @@ This is not so much a plan as a map-as-we-explore, to make sense of the literatu
 First step: semi-supervised learning with a GCN. We explore this in [📒gcn-supervised](https://github.com/ixxi-dante/nw2vec/blob/master/gcn-supervised.ipynb). Learning can be:
 
 * transductive, learning labels for unlabelled nodes in a graph where some nodes are already labelled ([✔Kipf & Welling, 2016, “Semi-Supervised Classification with Graph Convolutional Networks”](http://arxiv.org/abs/1609.02907), relying on [✔Tchebychev approximation to Graph convolutions](http://arxiv.org/abs/1606.09375))
-* inductive, learning a parametrisation of the features in the previous technique, such that you can generalise to unseen nodes ([🔴Hamilton, Ying, & Leskovec, 2017, “Inductive Representation Learning on Large Graphs”](http://arxiv.org/abs/1706.02216))
+* inductive, learning a parametrisation of the features in the previous technique, such that you can generalise to unseen nodes ([✔Hamilton, Ying, & Leskovec, 2017, “Inductive Representation Learning on Large Graphs”](http://arxiv.org/abs/1706.02216))
 * learning features on the edges can be incorporated using a bipartite graph ([✔van den Berg, Kipf, & Welling, 2017, “Graph Convolutional Matrix Completion”](http://arxiv.org/abs/1706.02263), and [🔵Schlichtkrull et al., 2017, “Modeling Relational Data with Graph Convolutional Networks”](http://arxiv.org/abs/1703.06103))
 * using an attention mechanism generalises the type of convolution (beating standard GCN), and paves the way for using edge features ([✔Veličković et al., 2017, “Graph Attention Networks”](http://arxiv.org/abs/1710.10903))
 
