@@ -52,7 +52,8 @@ Interpreting the auto-encoder can be done by:
 
 * **generating samples** from different representation, varying some dimensions and looking at the output
 * creating the **reconstruction-cost curve** and looking at its shape (does it have steps? are there canonical dimension numbers in the graph features?)
-* by **intermediate layer understanding** techniques ([🔵Alain & Bengio, 2016, “Understanding Intermediate Layers Using Linear Classifier Probes”](http://arxiv.org/abs/1610.01644))
+* **intermediate layer understanding** techniques ([🔵Alain & Bengio, 2016, “Understanding Intermediate Layers Using Linear Classifier Probes”](http://arxiv.org/abs/1610.01644))
+* encouraging a **disentangled latent space** (see refs in (🔵Generative Latent Attentive Sampler)[https://github.com/dojoteef/glas]
 
 
 # Orthogonal improvements
