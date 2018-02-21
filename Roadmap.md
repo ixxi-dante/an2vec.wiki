@@ -66,6 +66,7 @@ Several techniques are commonly used on top of general neural network principles
 
 * [✔Vincent et al., 2010, “Stacked Denoising Autoencoders: Learning Useful Representations in a Deep Network with a Local Denoising Criterion”](http://www.jmlr.org/papers/v11/vincent10a.html)
 * [🔴Nitish Srivastava et al., 2014, “Dropout: A Simple Way to Prevent Neural Networks from Overfitting”](http://jmlr.org/papers/v15/srivastava14a.html), which seems to generalise denoising techniques
+* [🔵Im, Ahn, Memisevic, & Bengio, 2015, “Denoising Criterion for Variational Auto-Encoding Framework”](https://arxiv.org/abs/1511.06406), which adds denoising to the Variational Auto-Encoding, and may clarify the link between DAE and VAE
 * [🔵Sparsity constraints](http://ufldl.stanford.edu/wiki/index.php/Autoencoders_and_Sparsity) in the optimised function
 
 
